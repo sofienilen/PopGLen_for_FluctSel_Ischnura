@@ -5,4 +5,4 @@ channels:
 
 dependencies:
   - minibwa =0.7
-  - samtools =1.15
+  - samtools =1.25
