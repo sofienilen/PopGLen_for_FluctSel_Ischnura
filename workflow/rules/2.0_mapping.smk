@@ -107,7 +107,7 @@ rule minibwa_map_paired:
         """
         minibwa map -t {threads} -R {params.readgroup} {input.idx} {input.reads} | \
             samtools sort -T {resources.tmpdir} -@ {threads} \
-            {input.ref} -o {output.bam} - &> {log}
+            {input.ref} -o {output.bam} &> {log}
         """
 
 
