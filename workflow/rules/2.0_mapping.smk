@@ -105,9 +105,8 @@ rule minibwa_map_paired:
         runtime="3d",
     shell:
         """
-        minibwa map -t {threads} {params.readgroup} {input.idx} {input.reads} | \
-            samtools sort -T {resources.tmpdir} -@ {threads} \
-            {input.ref} -o {output.bam} &> {log}
+        minibwa map -t {threads} {params.readgroup} {input.ref} {input.reads} | \
+            samtools sort -T {resources.tmpdir} -@ {threads} -o {output.bam} &> {log}
         """
 
 
